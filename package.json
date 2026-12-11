@@ -1,0 +1,53 @@
+{
+  "name": "astryx-integration-example",
+  "version": "0.1.0",
+  "description": "An example Astryx integration: one npm package with a component, a page template, a theme and docs. Fork it to make your own.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "astryx",
+    "astryx-integration"
+  ],
+  "files": [
+    "components",
+    "templates",
+    "themes",
+    "docs",
+    "assets",
+    "astryx.integration.mjs"
+  ],
+  "exports": {
+    "./components/ExampleCallout": "./components/ExampleCallout.tsx",
+    "./themes/example-sunrise": "./themes/example-sunrise/example-sunrise.js",
+    "./themes/example-sunrise.css": "./themes/example-sunrise/example-sunrise.css",
+    "./templates/example-welcome": "./templates/example-welcome.tsx",
+    "./templates/example-callout-showcase": "./templates/example-callout-showcase.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit && astryx integration check --strict",
+    "build:theme": "astryx theme build themes/example-sunrise/exampleSunriseTheme.ts",
+    "verify": "astryx integration verify"
+  },
+  "peerDependencies": {
+    "@astryxdesign/core": "^0.7.23",
+    "react": "^19.0.0",
+    "@astryxdesign/cli": ">=0.7.4"
+  },
+  "peerDependenciesMeta": {
+    "@astryxdesign/cli": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "^0.7.23",
+    "@astryxdesign/core": "^0.7.23",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josephfarina/astryx-integration-example.git"
+  }
+}
